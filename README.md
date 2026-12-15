@@ -1,8 +1,8 @@
 # Cześć, jestem Piotr 👋
 
-Junior Full Stack Developer z Bielska-Białej. Buduję aplikacje webowe i desktopowe w TypeScript, React i Rust. Szukam pierwszej komercyjnej roli.
+Programista full-stack z Bielska-Białej, inżynier informatyki. Tworzę aplikacje webowe w React, Next.js i TypeScript z bazą PostgreSQL oraz desktopowe w Tauri. Jestem po stażu full-stack w ebTech (10.2025 - 03.2026). Szukam pracy od zaraz: full-stack lub frontend, zdalnie lub hybrydowo.
 
-🌐 **[pponikiewski.dev](https://pponikiewski.dev)** — portfolio z case studies projektów
+🌐 **[pponikiewski.dev](https://pponikiewski.dev)** · portfolio z opisami projektów · [CV (PDF)](https://pponikiewski.dev/cv/Piotr_Ponikiewski_cv_pl.pdf)
 
 ---
 
@@ -24,6 +24,7 @@ Junior Full Stack Developer z Bielska-Białej. Buduję aplikacje webowe i deskto
 ![egui](https://img.shields.io/badge/egui-1E1E1E?style=flat-square)
 
 **Backend i bazy danych**
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -39,29 +40,32 @@ Junior Full Stack Developer z Bielska-Białej. Buduję aplikacje webowe i deskto
 
 ## Projekty
 
-### ⏱️ [Tracker](https://github.com/pponikiewski/tracker)
-Desktopowy time tracker dla zespołów (multi-tenant) z synchronizacją do chmury. Drzewo projektów `project → stage → substage → task`, logowanie czasu, dashboard z wykresami, workspace'y z linkami zaproszeń i rolami. Offline-first: lokalna baza SQLite, kolejka zmian (outbox) i scalanie LWW z Supabase, realtime i presence. Eksport CSV/Markdown, backup JSON, auto-updater przez GitHub Releases.  
-`Tauri 2` `Rust` `React 19` `TypeScript` `SQLite` `Supabase` `Zustand` `Recharts`  
-📦 [Pobierz najnowszą wersję](https://github.com/pponikiewski/tracker/releases/latest)
+### 🌹 [Róża Różańcowa](https://github.com/pponikiewski/roza-rozancowa)
+Aplikacja webowa (PWA) do zarządzania grupami Żywego Różańca: automatyczna rotacja tajemnic, zarządzanie członkami, powiadomienia push. Moja praca inżynierska, działa produkcyjnie i ma realnych użytkowników.  
+`React 19` `TypeScript` `Vite` `Supabase` `TanStack Query` `Zod` `Playwright`  
+🔗 [Otwórz aplikację](https://roza-pd.vercel.app)
 
 ### 🩺 [NetDoctor](https://github.com/pponikiewski/netdoctor)
 Diagnostyka sieci i optymalizacja opóźnień dla Windows. Odpowiada na pytanie: *gdzie dokładnie zrywa się połączenie?* Równolegle pinguje router i kilka adresów w internecie, a z układu błędów wskazuje winnego: kartę Wi-Fi, router, dostawcę albo DNS. Jeden plik `.exe` (~5 MB), bez instalatora i zależności.  
 `Rust` `egui` `Win32 API` `SQLite`  
 📦 [Pobierz najnowszą wersję](https://github.com/pponikiewski/netdoctor/releases/latest)
 
-### 🌹 [Róża Różańcowa](https://github.com/pponikiewski/roza-rozancowa)
-Aplikacja webowa do zarządzania grupami Żywego Różańca: automatyczna rotacja tajemnic, zarządzanie członkami, komunikacja we wspólnocie.  
-`React 19` `TypeScript` `Vite` `Supabase` `TanStack Query` `Zod` `Playwright`  
-🔗 [Demo](https://roza-pd.vercel.app)
+### ⏱️ [Timber](https://github.com/pponikiewski/tracker)
+Desktopowy time tracker dla zespołów (multi-tenant) z synchronizacją do chmury. Drzewo projektów `project → stage → substage → task`, logowanie czasu, dashboard z wykresami, workspace'y z linkami zaproszeń i rolami. Offline-first: lokalna baza SQLite, kolejka zmian (outbox) i scalanie LWW z Supabase, realtime i presence. Eksport CSV/Markdown, backup JSON, auto-updater przez GitHub Releases.  
+`Tauri 2` `Rust` `React 19` `TypeScript` `SQLite` `Supabase` `Zustand` `Recharts`  
+📦 [Pobierz najnowszą wersję](https://github.com/pponikiewski/tracker/releases/latest)
 
-### 🗂️ [Portfolio](https://github.com/pponikiewski/Portfolio)
-Dwujęzyczna (PL/EN) strona portfolio. Statyczne Astro, zero JavaScriptu po stronie klienta, testy na zbudowanym wyniku, Lighthouse 99–100.  
-`Astro` `TypeScript` `CSS` `GitHub Actions`  
-🔗 [pponikiewski.dev](https://pponikiewski.dev)
+### 🤿 [typeDive](https://pponikiewski.dev/pl/projects/typedive/)
+Aplikacja webowa do nauki pisania bezwzrokowego: kurs krok po kroku, test na czas, cztery podwodne gry i wskazówki od modelu językowego po każdym wyniku. Po polsku i po angielsku, bez konta. Kod jest w prywatnym repozytorium.  
+`Next.js` `React` `TypeScript` `Three.js` `Vitest` `Playwright`
 
 ### 💰 [Budgie](https://github.com/pponikiewski/budget)
 Desktopowa aplikacja do domowego budżetu. Przychody i wydatki z kategoriami, bilans na żywo, filtr po miesiącu, zestawienie wydatków per kategoria. Dane lokalnie w SQLite, działa offline, bez konta.  
 `Tauri 2` `Rust` `React 19` `TypeScript` `SQLite` `Drizzle ORM` `Tailwind v4`
+
+### 🗂️ [pponikiewski.dev](https://pponikiewski.dev)
+Dwujęzyczna (PL/EN) strona portfolio. Statyczne Astro na Cloudflare Workers, z testami na zbudowanym wyniku. [Poprzednia wersja](https://github.com/pponikiewski/Portfolio) ma otwarty kod.  
+`Astro` `TypeScript` `CSS` `Cloudflare Workers`
 
 ---
 
@@ -69,6 +73,6 @@ Desktopowa aplikacja do domowego budżetu. Przychody i wydatki z kategoriami, bi
 
 [![Portfolio](https://img.shields.io/badge/pponikiewski.dev-2449C4?style=flat-square&logo=googlechrome&logoColor=white)](https://pponikiewski.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piotr-ponikiewski-580679232/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:p.ponikiewski7@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ponikiewski.piotr@gmail.com)
 
 > 📍 Bielsko-Biała · 🎓 Informatyka · 🔍 Open to work
